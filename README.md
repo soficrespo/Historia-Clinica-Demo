@@ -8,7 +8,7 @@ Aplicación web para que médicos de una clínica lleven las **historias clínic
 
 ---
 
-## 🎬 Demo en video
+## Demo en video
 
 ### 1. Vista del médico
 
@@ -69,7 +69,7 @@ Al tratarse de datos de salud, la seguridad fue un eje del diseño:
 - Dictado por voz: **Web Speech API** del navegador 
 - Herramientas: Visual Studio · Git · GitHub 
 
-## 🗺️ Estado del proyecto
+## Estado del proyecto
 
 - [x] Pacientes, consultas, antecedentes, medicaciones y alertas
 - [x] Adjuntos de estudios (PDF e imágenes)
@@ -85,7 +85,7 @@ Al tratarse de datos de salud, la seguridad fue un eje del diseño:
 
 ---
 
-## 📄 Uso y derechos
+## Uso y derechos
 
 Proyecto personal en desarrollo. **Todos los derechos reservados**: el código no es de uso libre y este repositorio no incluye ninguna licencia de reutilización.
 
