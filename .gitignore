@@ -1,0 +1,14 @@
+# Los videos NO se suben con git: GitHub rechaza archivos de más de 100 MB y el repo se vuelve pesado.
+# Se agregan arrastrándolos al editor del README en github.com (ver instrucciones en la conversación).
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Sistema operativo y editores
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+.vscode/
