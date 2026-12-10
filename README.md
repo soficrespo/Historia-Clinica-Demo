@@ -2,9 +2,9 @@
 
 Aplicación web para que médicos de una clínica lleven las **historias clínicas de sus pacientes** de forma segura: fichas, consultas, medicaciones, estudios adjuntos y un panel de administración para gestionar al equipo.
 
-> 🇬🇧 *A web-based medical records system for a small clinic (ASP.NET Core). This repository is a **showcase only**: it contains demo videos and documentation. The source code is private.*
+*A web-based medical records system for a small clinic (ASP.NET Core). This repository is a **showcase only**: it contains demo videos and documentation. The source code is private.*
 
-> ⚠️ **Sobre este repositorio:** muestra cómo funciona el sistema y con qué está construido. **El código fuente es privado.** Todos los datos que aparecen en los videos (pacientes, médicos, estudios) son **ficticios**.
+**Sobre este repositorio:** muestra cómo funciona el sistema y con qué está construido. **El código fuente es privado.** Todos los datos que aparecen en los videos (pacientes, médicos, estudios) son **ficticios**.
 
 ---
 
@@ -15,10 +15,6 @@ Aplicación web para que médicos de una clínica lleven las **historias clínic
 
 
 https://github.com/user-attachments/assets/22dba076-7d1f-4975-8157-85f7fdd966ec
-
-### 2. Vista del administrador
-*Próximamente.*
-<!-- Pegá acá el video del administrador (arrastralo al editor de GitHub) -->
 
 ---
 
@@ -47,7 +43,7 @@ https://github.com/user-attachments/assets/22dba076-7d1f-4975-8157-85f7fdd966ec
 
 ---
 
-## 🔒 Seguridad y privacidad
+## Seguridad y privacidad
 
 Al tratarse de datos de salud, la seguridad fue un eje del diseño:
 
@@ -62,36 +58,16 @@ Al tratarse de datos de salud, la seguridad fue un eje del diseño:
 
 ---
 
-## 🛠️ Tecnologías
+## Tecnologías
 
-| Área | Tecnología |
-|---|---|
-| Lenguajes | **C#** (lógica del servidor) · **HTML5** y **CSS3** (pantallas) · **JavaScript** (interacciones, gráficos y dictado por voz) |
-| Framework | **.NET 10** · **ASP.NET Core MVC** (vistas Razor) |
-| Usuarios y roles | **ASP.NET Core Identity** (Administrador, Nutricionista, Cardiólogo) |
-| Acceso a datos | **Entity Framework Core** con migraciones |
-| Generación de PDF | **QuestPDF** |
-| Interfaz | **Bootstrap** · **jQuery** · **Chart.js** |
-| Dictado por voz | **Web Speech API** del navegador |
-| Herramientas | Visual Studio · Git · GitHub |
-
-### Estado de la infraestructura
-
-| Pieza | Hoy (desarrollo) | Destino en producción |
-|---|---|---|
-| Base de datos | SQLite | **PostgreSQL en Supabase** *(en camino)* |
-| Archivos adjuntos | Disco local, detrás de una capa de almacenamiento intercambiable | **Cloudflare R2** *(en camino)* |
-| Hosting de la aplicación | Equipo de desarrollo | **Railway** *(en camino)* |
-
-```mermaid
-flowchart LR
-    U["Médico o administrador<br/>(navegador en PC o tablet)"] -->|HTTPS| A["Aplicación web<br/>ASP.NET Core MVC"]
-    A --> D[("Base de datos<br/>SQLite hoy → PostgreSQL / Supabase")]
-    A --> F[("Archivos adjuntos<br/>disco local hoy → Cloudflare R2")]
-    A --> P["PDF de la historia clínica<br/>QuestPDF"]
-```
-
----
+- Lenguajes: **C#** (lógica del servidor) · **HTML5** y **CSS3** (pantallas) · **JavaScript** (interacciones, gráficos y dictado por voz) 
+- Framework: **.NET 10** · **ASP.NET Core MVC** (vistas Razor) 
+- Usuarios y roles: **ASP.NET Core Identity** (Administrador, Nutricionista, Cardiólogo) 
+- Acceso a datos: **Entity Framework Core** con migraciones 
+- Generación de PDF: **QuestPDF** 
+- Interfaz: **Bootstrap** · **jQuery** · **Chart.js** 
+- Dictado por voz: **Web Speech API** del navegador 
+- Herramientas: Visual Studio · Git · GitHub 
 
 ## 🗺️ Estado del proyecto
 
