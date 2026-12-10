@@ -16,8 +16,9 @@ Aplicación web para que médicos de una clínica lleven las **historias clínic
 
 https://github.com/user-attachments/assets/22dba076-7d1f-4975-8157-85f7fdd966ec
 
-
-
+### 2. Vista del administrador
+*Próximamente.*
+<!-- Pegá acá el video del administrador (arrastralo al editor de GitHub) -->
 
 ---
 
@@ -65,7 +66,8 @@ Al tratarse de datos de salud, la seguridad fue un eje del diseño:
 
 | Área | Tecnología |
 |---|---|
-| Lenguaje y framework | **C#** · **.NET 10** · **ASP.NET Core MVC** (Razor) |
+| Lenguajes | **C#** (lógica del servidor) · **HTML5** y **CSS3** (pantallas) · **JavaScript** (interacciones, gráficos y dictado por voz) |
+| Framework | **.NET 10** · **ASP.NET Core MVC** (vistas Razor) |
 | Usuarios y roles | **ASP.NET Core Identity** (Administrador, Nutricionista, Cardiólogo) |
 | Acceso a datos | **Entity Framework Core** con migraciones |
 | Generación de PDF | **QuestPDF** |
