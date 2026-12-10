@@ -11,10 +11,13 @@ Aplicación web para que médicos de una clínica lleven las **historias clínic
 ## 🎬 Demo en video
 
 ### 1. Vista del médico
-<!-- Pegá acá el video del médico (arrastralo al editor de GitHub) -->
 
-### 2. Vista del administrador
-<!-- Pegá acá el video del administrador (arrastralo al editor de GitHub) -->
+
+
+https://github.com/user-attachments/assets/22dba076-7d1f-4975-8157-85f7fdd966ec
+
+
+
 
 ---
 
